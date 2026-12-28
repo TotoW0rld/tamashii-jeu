@@ -31,6 +31,7 @@ Inutile de revenir ici : quand une nouvelle version sort, le jeu la propose sur 
 | Espace / Entrée | parler, valider |
 | Échap / X | menu, annuler |
 | Maj | courir (une fois les chaussures reçues) |
+| F11 | passer du plein écran à la fenêtre |
 | Espace, en combat | frapper au bon moment, esquiver |
 | F, en combat | parer |
 
