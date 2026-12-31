@@ -3,7 +3,7 @@
 Jeu de capture de créatures en pixel art, dans un archipel inspiré du Japon : explore Isari, noue un Lien avec les **Tamas**,
 et découvre pourquoi la Grande Cloche du mont Kazan s'est tue.
 
-*Le jeu est en cours de création : l'aventure s'arrête pour l'instant aux portes de Hasumi.*
+*Le jeu est en cours de création : l'aventure s'arrête pour l'instant en haut du Bois Écarlate, au nord de Momiji.*
 
 ## Télécharger
 
